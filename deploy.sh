@@ -1,7 +1,7 @@
 #!/bin/sh
 # epok — publish a byte-identical copy to deploy/public.
 #
-# The arrangement is the one in ../Boli laga bc/deploy: a separate git repo,
+# The arrangement is the one in ../../academics/Boli laga bc/deploy: a separate git repo,
 # gitignored by the parent, holding nothing but the files the browser needs.
 # It is a COPY, never a symlink and never the source itself — so what is
 # public is auditable as a fixed set, and nothing in the project folder can
